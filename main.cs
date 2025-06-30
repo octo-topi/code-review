@@ -11,7 +11,7 @@ public class GildedRose
         this.Items = Items;
     }
 
-    public void UpdateQuality()
+      public void UpdateQualityOfItems()
     {
         for (var i = 0; i < Items.Count; i++)
         {
